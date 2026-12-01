@@ -425,9 +425,159 @@
     </dl>
   </section>
 
-  <!-- ===================== § 5 MUSTER ===================== -->
+Vorschau:  node --run serve   →  http://localhost:8000
+
+Vorschau:  node --run serve   →  http://localhost:8000
+
+Vorschau:  node --run serve   →  http://localhost:8000
+
+Vorschau:  node --run serve   →  http://localhost:8000
+
+Vorschau:  node --run serve   →  http://localhost:8000
+
+  <!-- ===================== § 5 ZEITPROFIL ===================== -->
+  <section aria-labelledby="h-zeit">
+    <div class="par"><span>§ 5 — Zeitprofil</span><span>maschinell gezählt</span></div>
+    <h2 id="h-zeit">Das Jahr in vier Grafiken</h2>
+    <p>Die folgenden vier Darstellungen beruhen ausschließlich auf gezählten Werten: Zeitstempel und
+      Absender jeder einzelnen Nachricht. Es ist der Teil des Berichts, der ohne Auslegung auskommt.</p>
+
+    <figure class="fig">
+      <figcaption><span class="fno">Abb. 1</span> Nachrichten nach Wochentag</figcaption>
+      <div class="plot">
+        <svg viewBox="0 0 448 250" style="max-width:448px" role="img" aria-label="Säulendiagramm: Nachrichten nach Wochentag. Dienstag 1.985 und Montag 1.458 — die beiden Trainingstage — liegen deutlich über Mittwoch 1.081, Donnerstag 1.247, Freitag 968, Samstag 861 und Sonntag 654."><line class="grid" x1="46" x2="438" y1="208" y2="208"/><text class="ax" x="36" y="212" text-anchor="end">0</text><line class="grid" x1="46" x2="438" y1="162.5" y2="162.5"/><text class="ax" x="36" y="166.5" text-anchor="end">500</text><line class="grid" x1="46" x2="438" y1="117" y2="117"/><text class="ax" x="36" y="121" text-anchor="end">1.000</text><line class="grid" x1="46" x2="438" y1="71.5" y2="71.5"/><text class="ax" x="36" y="75.5" text-anchor="end">1.500</text><line class="grid" x1="46" x2="438" y1="26" y2="26"/><text class="ax" x="36" y="30" text-anchor="end">2.000</text><path class="mk-on" d="M62 208V79.322a4 4 0 0 1 4 -4h16a4 4 0 0 1 4 4V208Z"/><path class="mk-on" d="M118 208V31.36499999999998a4 4 0 0 1 4 -4h16a4 4 0 0 1 4 4V208Z"/><path class="mk-off" d="M174 208V113.629a4 4 0 0 1 4 -4h16a4 4 0 0 1 4 4V208Z"/><path class="mk-off" d="M230 208V98.523a4 4 0 0 1 4 -4h16a4 4 0 0 1 4 4V208Z"/><path class="mk-off" d="M286 208V123.912a4 4 0 0 1 4 -4h16a4 4 0 0 1 4 4V208Z"/><path class="mk-off" d="M342 208V133.649a4 4 0 0 1 4 -4h16a4 4 0 0 1 4 4V208Z"/><path class="mk-off" d="M398 208V152.486a4 4 0 0 1 4 -4h16a4 4 0 0 1 4 4V208Z"/><text class="ax" x="74" y="228" text-anchor="middle">Mo</text><text class="val" x="74" y="66.322" text-anchor="middle">1.458</text><text class="ax" x="130" y="228" text-anchor="middle">Di</text><text class="val" x="130" y="18.36499999999998" text-anchor="middle">1.985</text><text class="ax" x="186" y="228" text-anchor="middle">Mi</text><text class="ax" x="242" y="228" text-anchor="middle">Do</text><text class="ax" x="298" y="228" text-anchor="middle">Fr</text><text class="ax" x="354" y="228" text-anchor="middle">Sa</text><text class="ax" x="410" y="228" text-anchor="middle">So</text><rect class="hit" x="46" y="26" width="56" height="182" data-k="Mo" data-v="1.458 Nachrichten" data-n="Trainingstag" tabindex="0"/><rect class="hit" x="102" y="26" width="56" height="182" data-k="Di" data-v="1.985 Nachrichten" data-n="Trainingstag" tabindex="0"/><rect class="hit" x="158" y="26" width="56" height="182" data-k="Mi" data-v="1.081 Nachrichten" tabindex="0"/><rect class="hit" x="214" y="26" width="56" height="182" data-k="Do" data-v="1.247 Nachrichten" tabindex="0"/><rect class="hit" x="270" y="26" width="56" height="182" data-k="Fr" data-v="968 Nachrichten" tabindex="0"/><rect class="hit" x="326" y="26" width="56" height="182" data-k="Sa" data-v="861 Nachrichten" tabindex="0"/><rect class="hit" x="382" y="26" width="56" height="182" data-k="So" data-v="654 Nachrichten" tabindex="0"/></svg>
+      </div>
+      <p class="fnote">Der Dienstag ist der lauteste Tag der Woche, der Montag der zweitlauteste. Zusammen
+        tragen die beiden Trainingstage 3.443 der 8.254 Nachrichten — 41,7 % in 28,7 % der Tage.
+        Geredet wird, wenn trainiert werden müsste.</p>
+      <details class="numbers"><summary>Zahlen zu dieser Grafik</summary>
+<div class="scroll" tabindex="0"><table><caption>Nachrichten nach Wochentag, 01.01.–01.12.2026</caption><thead><tr><th scope="col">Wochentag</th><th scope="col">Nachrichten</th><th scope="col">Anteil</th></tr></thead><tbody><tr><th scope="row">Mo</th><td>1.458</td><td>17,7 %</td></tr><tr><th scope="row">Di</th><td>1.985</td><td>24,0 %</td></tr><tr><th scope="row">Mi</th><td>1.081</td><td>13,1 %</td></tr><tr><th scope="row">Do</th><td>1.247</td><td>15,1 %</td></tr><tr><th scope="row">Fr</th><td>968</td><td>11,7 %</td></tr><tr><th scope="row">Sa</th><td>861</td><td>10,4 %</td></tr><tr><th scope="row">So</th><td>654</td><td>7,9 %</td></tr></tbody></table></div></details>
+    </figure>
+
+    <figure class="fig">
+      <figcaption><span class="fno">Abb. 2</span> Nachrichten im Jahresverlauf</figcaption>
+      <div class="plot">
+        <svg viewBox="0 0 678 260" style="max-width:678px" role="img" aria-label="Säulendiagramm: Nachrichten je Monat von Januar bis November. Der November ist mit 1.142 Nachrichten der stärkste Monat, der Juli mit 530 der schwächste."><line class="grid" x1="52" x2="668" y1="218" y2="218"/><text class="ax" x="42" y="222" text-anchor="end">0</text><line class="grid" x1="52" x2="668" y1="154" y2="154"/><text class="ax" x="42" y="158" text-anchor="end">500</text><line class="grid" x1="52" x2="668" y1="90" y2="90"/><text class="ax" x="42" y="94" text-anchor="end">1.000</text><line class="grid" x1="52" x2="668" y1="26" y2="26"/><text class="ax" x="42" y="30" text-anchor="end">1.500</text><path class="mk-off" d="M68 218V139.184a4 4 0 0 1 4 -4h16a4 4 0 0 1 4 4V218Z"/><path class="mk-off" d="M124 218V132.016a4 4 0 0 1 4 -4h16a4 4 0 0 1 4 4V218Z"/><path class="mk-off" d="M180 218V132.4a4 4 0 0 1 4 -4h16a4 4 0 0 1 4 4V218Z"/><path class="mk-off" d="M236 218V124.72a4 4 0 0 1 4 -4h16a4 4 0 0 1 4 4V218Z"/><path class="mk-off" d="M292 218V130.224a4 4 0 0 1 4 -4h16a4 4 0 0 1 4 4V218Z"/><path class="mk-off" d="M348 218V113.968a4 4 0 0 1 4 -4h16a4 4 0 0 1 4 4V218Z"/><path class="mk-off" d="M404 218V154.16a4 4 0 0 1 4 -4h16a4 4 0 0 1 4 4V218Z"/><path class="mk-off" d="M460 218V121.008a4 4 0 0 1 4 -4h16a4 4 0 0 1 4 4V218Z"/><path class="mk-off" d="M516 218V145.968a4 4 0 0 1 4 -4h16a4 4 0 0 1 4 4V218Z"/><path class="mk-off" d="M572 218V124.848a4 4 0 0 1 4 -4h16a4 4 0 0 1 4 4V218Z"/><path class="mk-on" d="M628 218V75.82400000000001a4 4 0 0 1 4 -4h16a4 4 0 0 1 4 4V218Z"/><text class="ax" x="80" y="238" text-anchor="middle">Jan</text><text class="ax" x="136" y="238" text-anchor="middle">Feb</text><text class="ax" x="192" y="238" text-anchor="middle">Mär</text><text class="ax" x="248" y="238" text-anchor="middle">Apr</text><text class="ax" x="304" y="238" text-anchor="middle">Mai</text><text class="ax" x="360" y="238" text-anchor="middle">Jun</text><text class="ax" x="416" y="238" text-anchor="middle">Jul</text><text class="val" x="416" y="141.16" text-anchor="middle">530</text><text class="ax" x="472" y="238" text-anchor="middle">Aug</text><text class="ax" x="528" y="238" text-anchor="middle">Sep</text><text class="ax" x="584" y="238" text-anchor="middle">Okt</text><text class="ax" x="640" y="238" text-anchor="middle">Nov</text><text class="val" x="640" y="62.82400000000001" text-anchor="middle">1.142</text><rect class="hit" x="52" y="26" width="56" height="192" data-k="Januar" data-v="647 Nachrichten" tabindex="0"/><rect class="hit" x="108" y="26" width="56" height="192" data-k="Februar" data-v="703 Nachrichten" tabindex="0"/><rect class="hit" x="164" y="26" width="56" height="192" data-k="März" data-v="700 Nachrichten" tabindex="0"/><rect class="hit" x="220" y="26" width="56" height="192" data-k="April" data-v="760 Nachrichten" tabindex="0"/><rect class="hit" x="276" y="26" width="56" height="192" data-k="Mai" data-v="717 Nachrichten" tabindex="0"/><rect class="hit" x="332" y="26" width="56" height="192" data-k="Juni" data-v="844 Nachrichten" tabindex="0"/><rect class="hit" x="388" y="26" width="56" height="192" data-k="Juli" data-v="530 Nachrichten" tabindex="0"/><rect class="hit" x="444" y="26" width="56" height="192" data-k="August" data-v="789 Nachrichten" tabindex="0"/><rect class="hit" x="500" y="26" width="56" height="192" data-k="September" data-v="594 Nachrichten" tabindex="0"/><rect class="hit" x="556" y="26" width="56" height="192" data-k="Oktober" data-v="759 Nachrichten" tabindex="0"/><rect class="hit" x="612" y="26" width="56" height="192" data-k="November" data-v="1.142 Nachrichten" tabindex="0"/></svg>
+      </div>
+      <p class="fnote">Der November bricht aus: 1.142 Nachrichten, 53 % über dem Monatsmittel und
+        mehr als doppelt so viele wie im Juli. Es ist der Monat der Ausrede des Jahres (24.11.) und
+        des verschärften Zulässigkeitskatalogs (03.11.) — Befund 3 bestätigt sich, allerdings
+        schärfer als vermutet: die Saison hat genau einen Höhepunkt, und er liegt am Jahresende.</p>
+      <details class="numbers"><summary>Zahlen zu dieser Grafik</summary>
+<div class="scroll" tabindex="0"><table><caption>Nachrichten je Monat; Dezember (1 Berichtstag, 69 Nachrichten) nicht dargestellt</caption><thead><tr><th scope="col">Monat</th><th scope="col">Nachrichten</th></tr></thead><tbody><tr><th scope="row">Januar</th><td>647</td></tr><tr><th scope="row">Februar</th><td>703</td></tr><tr><th scope="row">März</th><td>700</td></tr><tr><th scope="row">April</th><td>760</td></tr><tr><th scope="row">Mai</th><td>717</td></tr><tr><th scope="row">Juni</th><td>844</td></tr><tr><th scope="row">Juli</th><td>530</td></tr><tr><th scope="row">August</th><td>789</td></tr><tr><th scope="row">September</th><td>594</td></tr><tr><th scope="row">Oktober</th><td>759</td></tr><tr><th scope="row">November</th><td>1.142</td></tr><tr><th scope="row">Dezember (1 Tag)</th><td>69</td></tr></tbody></table></div></details>
+    </figure>
+
+    <figure class="fig">
+      <figcaption><span class="fno">Abb. 3</span> Wann die Ausreden eintreffen</figcaption>
+      <div class="plot">
+        <svg viewBox="0 0 860 300" style="max-width:860px;min-width:860px" role="img" aria-label="Liniendiagramm: Anteil der Nachrichten je Stunde. An Trainingstagen liegt der Höchstwert mit 12,52 Prozent um 14 Uhr — der Einreichungsfrist — gegenüber 8,44 Prozent an übrigen Tagen. Nach 19 Uhr fallen die Trainingstage auf 3,08 Prozent, die übrigen Tage auf 6,73 Prozent."><line class="grid" x1="44" x2="732" y1="256" y2="256"/><text class="ax" x="34" y="260" text-anchor="end">0 %</text><line class="grid" x1="44" x2="732" y1="180.66666666666669" y2="180.66666666666669"/><text class="ax" x="34" y="184.66666666666669" text-anchor="end">5 %</text><line class="grid" x1="44" x2="732" y1="105.33333333333334" y2="105.33333333333334"/><text class="ax" x="34" y="109.33333333333334" text-anchor="end">10 %</text><line class="grid" x1="44" x2="732" y1="30" y2="30"/><text class="ax" x="34" y="34" text-anchor="end">15 %</text><text class="ax" x="44" y="276" text-anchor="middle">07</text><text class="ax" x="173" y="276" text-anchor="middle">10</text><text class="ax" x="302" y="276" text-anchor="middle">13</text><text class="ax" x="431" y="276" text-anchor="middle">16</text><text class="ax" x="560" y="276" text-anchor="middle">19</text><text class="ax" x="689" y="276" text-anchor="middle">22</text><text class="ax" x="732" y="276" text-anchor="middle">23</text><line class="frist" x1="345" x2="345" y1="22" y2="256"/><text class="frist-t" x="337" y="17" text-anchor="end">Einreichungsfrist 14 Uhr</text><path class="ln-off" d="M44.0 243.2L87.0 206.9L130.0 155.2L173.0 158.2L216.0 156.1L259.0 141.6L302.0 169.2L345.0 128.8L388.0 147.7L431.0 137.0L474.0 140.1L517.0 139.5L560.0 154.6L603.0 193.0L646.0 193.6L689.0 202.1L732.0 220.0"/><path class="ln-on" d="M44.0 251.6L87.0 240.6L130.0 193.0L173.0 180.7L216.0 143.6L259.0 99.8L302.0 121.2L345.0 67.4L388.0 127.8L431.0 120.9L474.0 97.6L517.0 96.3L560.0 209.6L603.0 218.8L646.0 229.3L689.0 222.3L732.0 229.8"/><circle class="dot-on ring" cx="345" cy="67.36533333333333" r="5"/><text class="val" x="354" y="59.365333333333325">12,52 %</text><line class="ln-on" x1="744" x2="758" y1="229.784" y2="229.784"/><text class="key-on" x="764" y="233.784">Trainingstage</text><line class="ln-off" x1="744" x2="758" y1="219.99066666666667" y2="219.99066666666667"/><text class="key-off" x="764" y="223.99066666666667">übrige Tage</text><rect class="hit" x="22.5" y="30" width="43.0" height="226" data-k="07:00 Uhr" data-v="0,29 % Trainingstage · 0,85 % übrige" data-n="10 / 41 Nachrichten" tabindex="0"/><rect class="hit" x="65.5" y="30" width="43.0" height="226" data-k="08:00 Uhr" data-v="1,02 % Trainingstage · 3,26 % übrige" data-n="35 / 157 Nachrichten" tabindex="0"/><rect class="hit" x="108.5" y="30" width="43.0" height="226" data-k="09:00 Uhr" data-v="4,18 % Trainingstage · 6,69 % übrige" data-n="144 / 322 Nachrichten" tabindex="0"/><rect class="hit" x="151.5" y="30" width="43.0" height="226" data-k="10:00 Uhr" data-v="5,00 % Trainingstage · 6,49 % übrige" data-n="172 / 312 Nachrichten" tabindex="0"/><rect class="hit" x="194.5" y="30" width="43.0" height="226" data-k="11:00 Uhr" data-v="7,46 % Trainingstage · 6,63 % übrige" data-n="257 / 319 Nachrichten" tabindex="0"/><rect class="hit" x="237.5" y="30" width="43.0" height="226" data-k="12:00 Uhr" data-v="10,37 % Trainingstage · 7,59 % übrige" data-n="357 / 365 Nachrichten" tabindex="0"/><rect class="hit" x="280.5" y="30" width="43.0" height="226" data-k="13:00 Uhr" data-v="8,95 % Trainingstage · 5,76 % übrige" data-n="308 / 277 Nachrichten" tabindex="0"/><rect class="hit" x="323.5" y="30" width="43.0" height="226" data-k="14:00 Uhr" data-v="12,52 % Trainingstage · 8,44 % übrige" data-n="431 / 406 Nachrichten" tabindex="0"/><rect class="hit" x="366.5" y="30" width="43.0" height="226" data-k="15:00 Uhr" data-v="8,51 % Trainingstage · 7,19 % übrige" data-n="293 / 346 Nachrichten" tabindex="0"/><rect class="hit" x="409.5" y="30" width="43.0" height="226" data-k="16:00 Uhr" data-v="8,97 % Trainingstage · 7,90 % übrige" data-n="309 / 380 Nachrichten" tabindex="0"/><rect class="hit" x="452.5" y="30" width="43.0" height="226" data-k="17:00 Uhr" data-v="10,51 % Trainingstage · 7,69 % übrige" data-n="362 / 370 Nachrichten" tabindex="0"/><rect class="hit" x="495.5" y="30" width="43.0" height="226" data-k="18:00 Uhr" data-v="10,60 % Trainingstage · 7,73 % übrige" data-n="365 / 372 Nachrichten" tabindex="0"/><rect class="hit" x="538.5" y="30" width="43.0" height="226" data-k="19:00 Uhr" data-v="3,08 % Trainingstage · 6,73 % übrige" data-n="106 / 324 Nachrichten" tabindex="0"/><rect class="hit" x="581.5" y="30" width="43.0" height="226" data-k="20:00 Uhr" data-v="2,47 % Trainingstage · 4,18 % übrige" data-n="85 / 201 Nachrichten" tabindex="0"/><rect class="hit" x="624.5" y="30" width="43.0" height="226" data-k="21:00 Uhr" data-v="1,77 % Trainingstage · 4,14 % übrige" data-n="61 / 199 Nachrichten" tabindex="0"/><rect class="hit" x="667.5" y="30" width="43.0" height="226" data-k="22:00 Uhr" data-v="2,24 % Trainingstage · 3,58 % übrige" data-n="77 / 172 Nachrichten" tabindex="0"/><rect class="hit" x="710.5" y="30" width="43.0" height="226" data-k="23:00 Uhr" data-v="1,74 % Trainingstage · 2,39 % übrige" data-n="60 / 115 Nachrichten" tabindex="0"/></svg>
+      </div>
+      <p class="fnote">Der härteste Befund des Berichts. Die am 27.01. eingeführte Einreichungsfrist
+        um 14 Uhr ist an Trainingstagen die lauteste Stunde des Tages: 12,52 % aller Nachrichten
+        gegenüber 8,44 % an Tagen ohne Training. Die Frist hat den Tagesablauf des Vereins tatsächlich
+        umgebaut. Nach 19 Uhr kippt das Verhältnis — dann wird entweder trainiert oder geschwiegen
+        (3,08 % gegen 6,73 %).</p>
+      <details class="numbers"><summary>Zahlen zu dieser Grafik</summary>
+<div class="scroll" tabindex="0"><table><caption>Anteil der Nachrichten je Stunde, Trainingstage (Mo+Di, n=3.443) gegen übrige Tage (n=4.811)</caption><thead><tr><th scope="col">Stunde</th><th scope="col">Trainingstage</th><th scope="col">Anteil</th><th scope="col">übrige Tage</th><th scope="col">Anteil</th></tr></thead><tbody><tr><th scope="row">07:00</th><td>10</td><td>0,29 %</td><td>41</td><td>0,85 %</td></tr><tr><th scope="row">08:00</th><td>35</td><td>1,02 %</td><td>157</td><td>3,26 %</td></tr><tr><th scope="row">09:00</th><td>144</td><td>4,18 %</td><td>322</td><td>6,69 %</td></tr><tr><th scope="row">10:00</th><td>172</td><td>5,00 %</td><td>312</td><td>6,49 %</td></tr><tr><th scope="row">11:00</th><td>257</td><td>7,46 %</td><td>319</td><td>6,63 %</td></tr><tr><th scope="row">12:00</th><td>357</td><td>10,37 %</td><td>365</td><td>7,59 %</td></tr><tr><th scope="row">13:00</th><td>308</td><td>8,95 %</td><td>277</td><td>5,76 %</td></tr><tr><th scope="row">14:00</th><td>431</td><td>12,52 %</td><td>406</td><td>8,44 %</td></tr><tr><th scope="row">15:00</th><td>293</td><td>8,51 %</td><td>346</td><td>7,19 %</td></tr><tr><th scope="row">16:00</th><td>309</td><td>8,97 %</td><td>380</td><td>7,90 %</td></tr><tr><th scope="row">17:00</th><td>362</td><td>10,51 %</td><td>370</td><td>7,69 %</td></tr><tr><th scope="row">18:00</th><td>365</td><td>10,60 %</td><td>372</td><td>7,73 %</td></tr><tr><th scope="row">19:00</th><td>106</td><td>3,08 %</td><td>324</td><td>6,73 %</td></tr><tr><th scope="row">20:00</th><td>85</td><td>2,47 %</td><td>201</td><td>4,18 %</td></tr><tr><th scope="row">21:00</th><td>61</td><td>1,77 %</td><td>199</td><td>4,14 %</td></tr><tr><th scope="row">22:00</th><td>77</td><td>2,24 %</td><td>172</td><td>3,58 %</td></tr><tr><th scope="row">23:00</th><td>60</td><td>1,74 %</td><td>115</td><td>2,39 %</td></tr></tbody></table></div></details>
+    </figure>
+
+    <figure class="fig">
+      <figcaption><span class="fno">Abb. 4</span> Acht Jahresverläufe, gleicher Maßstab</figcaption>
+      <div class="smalls">
+<figure class="sm">
+  <figcaption><b>Der King</b><span>Till · 2.165</span></figcaption>
+  <svg viewBox="0 0 268 104" role="img" aria-label="Der King (Till): 2.165 Nachrichten Januar bis November, Höchstwert 278 im November.">
+    <line class="grid" x1="4" x2="264" y1="84" y2="84"/>
+    <path class="ar-on" d="M4.0 51.7L30.0 62.9L56.0 46.4L82.0 41.9L108.0 58.1L134.0 49.5L160.0 61.3L186.0 46.9L212.0 56.0L238.0 47.5L264.0 37.2L264.0 84L4.0 84Z"/><path class="ln-on" d="M4.0 51.7L30.0 62.9L56.0 46.4L82.0 41.9L108.0 58.1L134.0 49.5L160.0 61.3L186.0 46.9L212.0 56.0L238.0 47.5L264.0 37.2"/>
+    <circle class="dot-on ring" cx="264.0" cy="37.2" r="4"/>
+    <text class="val" x="264.0" y="29.2" text-anchor="end">278</text>
+    <rect class="hit" x="-9.0" y="20" width="26.0" height="64" data-k="Januar" data-v="192 Nachrichten" data-n="Der King · Till" tabindex="0"/><rect class="hit" x="17.0" y="20" width="26.0" height="64" data-k="Februar" data-v="125 Nachrichten" data-n="Der King · Till" tabindex="0"/><rect class="hit" x="43.0" y="20" width="26.0" height="64" data-k="März" data-v="223 Nachrichten" data-n="Der King · Till" tabindex="0"/><rect class="hit" x="69.0" y="20" width="26.0" height="64" data-k="April" data-v="250 Nachrichten" data-n="Der King · Till" tabindex="0"/><rect class="hit" x="95.0" y="20" width="26.0" height="64" data-k="Mai" data-v="154 Nachrichten" data-n="Der King · Till" tabindex="0"/><rect class="hit" x="121.0" y="20" width="26.0" height="64" data-k="Juni" data-v="205 Nachrichten" data-n="Der King · Till" tabindex="0"/><rect class="hit" x="147.0" y="20" width="26.0" height="64" data-k="Juli" data-v="135 Nachrichten" data-n="Der King · Till" tabindex="0"/><rect class="hit" x="173.0" y="20" width="26.0" height="64" data-k="August" data-v="220 Nachrichten" data-n="Der King · Till" tabindex="0"/><rect class="hit" x="199.0" y="20" width="26.0" height="64" data-k="September" data-v="166 Nachrichten" data-n="Der King · Till" tabindex="0"/><rect class="hit" x="225.0" y="20" width="26.0" height="64" data-k="Oktober" data-v="217 Nachrichten" data-n="Der King · Till" tabindex="0"/><rect class="hit" x="251.0" y="20" width="26.0" height="64" data-k="November" data-v="278 Nachrichten" data-n="Der King · Till" tabindex="0"/>
+  </svg>
+</figure>
+<figure class="sm">
+  <figcaption><b>Der Allerheftigste</b><span>Debis · 2.111</span></figcaption>
+  <svg viewBox="0 0 268 104" role="img" aria-label="Der Allerheftigste (Debis): 2.111 Nachrichten Januar bis November, Höchstwert 365 im November.">
+    <line class="grid" x1="4" x2="264" y1="84" y2="84"/>
+    <path class="ar-on" d="M4.0 57.4L30.0 51.8L56.0 54.5L82.0 58.4L108.0 47.8L134.0 44.6L160.0 64.6L186.0 54.4L212.0 58.4L238.0 54.0L264.0 22.5L264.0 84L4.0 84Z"/><path class="ln-on" d="M4.0 57.4L30.0 51.8L56.0 54.5L82.0 58.4L108.0 47.8L134.0 44.6L160.0 64.6L186.0 54.4L212.0 58.4L238.0 54.0L264.0 22.5"/>
+    <circle class="dot-on ring" cx="264.0" cy="22.5" r="4"/>
+    <text class="val" x="264.0" y="14.5" text-anchor="end">365</text>
+    <rect class="hit" x="-9.0" y="20" width="26.0" height="64" data-k="Januar" data-v="158 Nachrichten" data-n="Der Allerheftigste · Debis" tabindex="0"/><rect class="hit" x="17.0" y="20" width="26.0" height="64" data-k="Februar" data-v="191 Nachrichten" data-n="Der Allerheftigste · Debis" tabindex="0"/><rect class="hit" x="43.0" y="20" width="26.0" height="64" data-k="März" data-v="175 Nachrichten" data-n="Der Allerheftigste · Debis" tabindex="0"/><rect class="hit" x="69.0" y="20" width="26.0" height="64" data-k="April" data-v="152 Nachrichten" data-n="Der Allerheftigste · Debis" tabindex="0"/><rect class="hit" x="95.0" y="20" width="26.0" height="64" data-k="Mai" data-v="215 Nachrichten" data-n="Der Allerheftigste · Debis" tabindex="0"/><rect class="hit" x="121.0" y="20" width="26.0" height="64" data-k="Juni" data-v="234 Nachrichten" data-n="Der Allerheftigste · Debis" tabindex="0"/><rect class="hit" x="147.0" y="20" width="26.0" height="64" data-k="Juli" data-v="115 Nachrichten" data-n="Der Allerheftigste · Debis" tabindex="0"/><rect class="hit" x="173.0" y="20" width="26.0" height="64" data-k="August" data-v="176 Nachrichten" data-n="Der Allerheftigste · Debis" tabindex="0"/><rect class="hit" x="199.0" y="20" width="26.0" height="64" data-k="September" data-v="152 Nachrichten" data-n="Der Allerheftigste · Debis" tabindex="0"/><rect class="hit" x="225.0" y="20" width="26.0" height="64" data-k="Oktober" data-v="178 Nachrichten" data-n="Der Allerheftigste · Debis" tabindex="0"/><rect class="hit" x="251.0" y="20" width="26.0" height="64" data-k="November" data-v="365 Nachrichten" data-n="Der Allerheftigste · Debis" tabindex="0"/>
+  </svg>
+</figure>
+<figure class="sm">
+  <figcaption><b>Die Legende</b><span>Loïc · 1.132</span></figcaption>
+  <svg viewBox="0 0 268 104" role="img" aria-label="Die Legende (Loïc): 1.132 Nachrichten Januar bis November, Höchstwert 171 im November.">
+    <line class="grid" x1="4" x2="264" y1="84" y2="84"/>
+    <path class="ar-on" d="M4.0 67.0L30.0 66.1L56.0 69.3L82.0 66.8L108.0 70.4L134.0 71.7L160.0 68.2L186.0 59.9L212.0 70.2L238.0 68.5L264.0 55.2L264.0 84L4.0 84Z"/><path class="ln-on" d="M4.0 67.0L30.0 66.1L56.0 69.3L82.0 66.8L108.0 70.4L134.0 71.7L160.0 68.2L186.0 59.9L212.0 70.2L238.0 68.5L264.0 55.2"/>
+    <circle class="dot-on ring" cx="264.0" cy="55.2" r="4"/>
+    <text class="val" x="264.0" y="47.2" text-anchor="end">171</text>
+    <rect class="hit" x="-9.0" y="20" width="26.0" height="64" data-k="Januar" data-v="101 Nachrichten" data-n="Die Legende · Loïc" tabindex="0"/><rect class="hit" x="17.0" y="20" width="26.0" height="64" data-k="Februar" data-v="106 Nachrichten" data-n="Die Legende · Loïc" tabindex="0"/><rect class="hit" x="43.0" y="20" width="26.0" height="64" data-k="März" data-v="87 Nachrichten" data-n="Die Legende · Loïc" tabindex="0"/><rect class="hit" x="69.0" y="20" width="26.0" height="64" data-k="April" data-v="102 Nachrichten" data-n="Die Legende · Loïc" tabindex="0"/><rect class="hit" x="95.0" y="20" width="26.0" height="64" data-k="Mai" data-v="81 Nachrichten" data-n="Die Legende · Loïc" tabindex="0"/><rect class="hit" x="121.0" y="20" width="26.0" height="64" data-k="Juni" data-v="73 Nachrichten" data-n="Die Legende · Loïc" tabindex="0"/><rect class="hit" x="147.0" y="20" width="26.0" height="64" data-k="Juli" data-v="94 Nachrichten" data-n="Die Legende · Loïc" tabindex="0"/><rect class="hit" x="173.0" y="20" width="26.0" height="64" data-k="August" data-v="143 Nachrichten" data-n="Die Legende · Loïc" tabindex="0"/><rect class="hit" x="199.0" y="20" width="26.0" height="64" data-k="September" data-v="82 Nachrichten" data-n="Die Legende · Loïc" tabindex="0"/><rect class="hit" x="225.0" y="20" width="26.0" height="64" data-k="Oktober" data-v="92 Nachrichten" data-n="Die Legende · Loïc" tabindex="0"/><rect class="hit" x="251.0" y="20" width="26.0" height="64" data-k="November" data-v="171 Nachrichten" data-n="Die Legende · Loïc" tabindex="0"/>
+  </svg>
+</figure>
+<figure class="sm">
+  <figcaption><b>Der Allergeilste</b><span>Max · 1.083</span></figcaption>
+  <svg viewBox="0 0 268 104" role="img" aria-label="Der Allergeilste (Max): 1.083 Nachrichten Januar bis November, Höchstwert 144 im Februar.">
+    <line class="grid" x1="4" x2="264" y1="84" y2="84"/>
+    <path class="ar-on" d="M4.0 69.3L30.0 59.7L56.0 71.5L82.0 67.0L108.0 66.8L134.0 61.9L160.0 73.1L186.0 71.9L212.0 68.8L238.0 66.0L264.0 65.5L264.0 84L4.0 84Z"/><path class="ln-on" d="M4.0 69.3L30.0 59.7L56.0 71.5L82.0 67.0L108.0 66.8L134.0 61.9L160.0 73.1L186.0 71.9L212.0 68.8L238.0 66.0L264.0 65.5"/>
+    <circle class="dot-on ring" cx="30.0" cy="59.7" r="4"/>
+    <text class="val" x="30.0" y="51.7" text-anchor="start">144</text>
+    <rect class="hit" x="-9.0" y="20" width="26.0" height="64" data-k="Januar" data-v="87 Nachrichten" data-n="Der Allergeilste · Max" tabindex="0"/><rect class="hit" x="17.0" y="20" width="26.0" height="64" data-k="Februar" data-v="144 Nachrichten" data-n="Der Allergeilste · Max" tabindex="0"/><rect class="hit" x="43.0" y="20" width="26.0" height="64" data-k="März" data-v="74 Nachrichten" data-n="Der Allergeilste · Max" tabindex="0"/><rect class="hit" x="69.0" y="20" width="26.0" height="64" data-k="April" data-v="101 Nachrichten" data-n="Der Allergeilste · Max" tabindex="0"/><rect class="hit" x="95.0" y="20" width="26.0" height="64" data-k="Mai" data-v="102 Nachrichten" data-n="Der Allergeilste · Max" tabindex="0"/><rect class="hit" x="121.0" y="20" width="26.0" height="64" data-k="Juni" data-v="131 Nachrichten" data-n="Der Allergeilste · Max" tabindex="0"/><rect class="hit" x="147.0" y="20" width="26.0" height="64" data-k="Juli" data-v="65 Nachrichten" data-n="Der Allergeilste · Max" tabindex="0"/><rect class="hit" x="173.0" y="20" width="26.0" height="64" data-k="August" data-v="72 Nachrichten" data-n="Der Allergeilste · Max" tabindex="0"/><rect class="hit" x="199.0" y="20" width="26.0" height="64" data-k="September" data-v="90 Nachrichten" data-n="Der Allergeilste · Max" tabindex="0"/><rect class="hit" x="225.0" y="20" width="26.0" height="64" data-k="Oktober" data-v="107 Nachrichten" data-n="Der Allergeilste · Max" tabindex="0"/><rect class="hit" x="251.0" y="20" width="26.0" height="64" data-k="November" data-v="110 Nachrichten" data-n="Der Allergeilste · Max" tabindex="0"/>
+  </svg>
+</figure>
+<figure class="sm">
+  <figcaption><b>Der Kern</b><span>Sebastian · 605</span></figcaption>
+  <svg viewBox="0 0 268 104" role="img" aria-label="Der Kern (Sebastian): 605 Nachrichten Januar bis November, Höchstwert 114 im Juni.">
+    <line class="grid" x1="4" x2="264" y1="84" y2="84"/>
+    <path class="ar-on" d="M4.0 81.3L30.0 82.8L56.0 76.4L82.0 72.2L108.0 73.1L134.0 64.8L160.0 76.3L186.0 73.2L212.0 79.8L238.0 75.1L264.0 67.2L264.0 84L4.0 84Z"/><path class="ln-on" d="M4.0 81.3L30.0 82.8L56.0 76.4L82.0 72.2L108.0 73.1L134.0 64.8L160.0 76.3L186.0 73.2L212.0 79.8L238.0 75.1L264.0 67.2"/>
+    <circle class="dot-on ring" cx="134.0" cy="64.8" r="4"/>
+    <text class="val" x="134.0" y="56.8" text-anchor="middle">114</text>
+    <rect class="hit" x="-9.0" y="20" width="26.0" height="64" data-k="Januar" data-v="16 Nachrichten" data-n="Der Kern · Sebastian" tabindex="0"/><rect class="hit" x="17.0" y="20" width="26.0" height="64" data-k="Februar" data-v="7 Nachrichten" data-n="Der Kern · Sebastian" tabindex="0"/><rect class="hit" x="43.0" y="20" width="26.0" height="64" data-k="März" data-v="45 Nachrichten" data-n="Der Kern · Sebastian" tabindex="0"/><rect class="hit" x="69.0" y="20" width="26.0" height="64" data-k="April" data-v="70 Nachrichten" data-n="Der Kern · Sebastian" tabindex="0"/><rect class="hit" x="95.0" y="20" width="26.0" height="64" data-k="Mai" data-v="65 Nachrichten" data-n="Der Kern · Sebastian" tabindex="0"/><rect class="hit" x="121.0" y="20" width="26.0" height="64" data-k="Juni" data-v="114 Nachrichten" data-n="Der Kern · Sebastian" tabindex="0"/><rect class="hit" x="147.0" y="20" width="26.0" height="64" data-k="Juli" data-v="46 Nachrichten" data-n="Der Kern · Sebastian" tabindex="0"/><rect class="hit" x="173.0" y="20" width="26.0" height="64" data-k="August" data-v="64 Nachrichten" data-n="Der Kern · Sebastian" tabindex="0"/><rect class="hit" x="199.0" y="20" width="26.0" height="64" data-k="September" data-v="25 Nachrichten" data-n="Der Kern · Sebastian" tabindex="0"/><rect class="hit" x="225.0" y="20" width="26.0" height="64" data-k="Oktober" data-v="53 Nachrichten" data-n="Der Kern · Sebastian" tabindex="0"/><rect class="hit" x="251.0" y="20" width="26.0" height="64" data-k="November" data-v="100 Nachrichten" data-n="Der Kern · Sebastian" tabindex="0"/>
+  </svg>
+</figure>
+<figure class="sm">
+  <figcaption><b>Der Prinz</b><span>Simon · 583</span></figcaption>
+  <svg viewBox="0 0 268 104" role="img" aria-label="Der Prinz (Simon): 583 Nachrichten Januar bis November, Höchstwert 79 im August.">
+    <line class="grid" x1="4" x2="264" y1="84" y2="84"/>
+    <path class="ar-on" d="M4.0 75.4L30.0 71.9L56.0 74.7L82.0 76.1L108.0 76.6L134.0 74.1L160.0 77.4L186.0 70.7L212.0 76.3L238.0 77.9L264.0 74.7L264.0 84L4.0 84Z"/><path class="ln-on" d="M4.0 75.4L30.0 71.9L56.0 74.7L82.0 76.1L108.0 76.6L134.0 74.1L160.0 77.4L186.0 70.7L212.0 76.3L238.0 77.9L264.0 74.7"/>
+    <circle class="dot-on ring" cx="186.0" cy="70.7" r="4"/>
+    <text class="val" x="186.0" y="62.7" text-anchor="middle">79</text>
+    <rect class="hit" x="-9.0" y="20" width="26.0" height="64" data-k="Januar" data-v="51 Nachrichten" data-n="Der Prinz · Simon" tabindex="0"/><rect class="hit" x="17.0" y="20" width="26.0" height="64" data-k="Februar" data-v="72 Nachrichten" data-n="Der Prinz · Simon" tabindex="0"/><rect class="hit" x="43.0" y="20" width="26.0" height="64" data-k="März" data-v="55 Nachrichten" data-n="Der Prinz · Simon" tabindex="0"/><rect class="hit" x="69.0" y="20" width="26.0" height="64" data-k="April" data-v="47 Nachrichten" data-n="Der Prinz · Simon" tabindex="0"/><rect class="hit" x="95.0" y="20" width="26.0" height="64" data-k="Mai" data-v="44 Nachrichten" data-n="Der Prinz · Simon" tabindex="0"/><rect class="hit" x="121.0" y="20" width="26.0" height="64" data-k="Juni" data-v="59 Nachrichten" data-n="Der Prinz · Simon" tabindex="0"/><rect class="hit" x="147.0" y="20" width="26.0" height="64" data-k="Juli" data-v="39 Nachrichten" data-n="Der Prinz · Simon" tabindex="0"/><rect class="hit" x="173.0" y="20" width="26.0" height="64" data-k="August" data-v="79 Nachrichten" data-n="Der Prinz · Simon" tabindex="0"/><rect class="hit" x="199.0" y="20" width="26.0" height="64" data-k="September" data-v="46 Nachrichten" data-n="Der Prinz · Simon" tabindex="0"/><rect class="hit" x="225.0" y="20" width="26.0" height="64" data-k="Oktober" data-v="36 Nachrichten" data-n="Der Prinz · Simon" tabindex="0"/><rect class="hit" x="251.0" y="20" width="26.0" height="64" data-k="November" data-v="55 Nachrichten" data-n="Der Prinz · Simon" tabindex="0"/>
+  </svg>
+</figure>
+<figure class="sm">
+  <figcaption><b>Der Lord</b><span>Niklas · 416</span></figcaption>
+  <svg viewBox="0 0 268 104" role="img" aria-label="Der Lord (Niklas): 416 Nachrichten Januar bis November, Höchstwert 58 im Februar.">
+    <line class="grid" x1="4" x2="264" y1="84" y2="84"/>
+    <path class="ar-on" d="M4.0 76.9L30.0 74.2L56.0 77.1L82.0 77.6L108.0 74.6L134.0 79.3L160.0 77.9L186.0 78.9L212.0 80.6L238.0 76.1L264.0 80.6L264.0 84L4.0 84Z"/><path class="ln-on" d="M4.0 76.9L30.0 74.2L56.0 77.1L82.0 77.6L108.0 74.6L134.0 79.3L160.0 77.9L186.0 78.9L212.0 80.6L238.0 76.1L264.0 80.6"/>
+    <circle class="dot-on ring" cx="30.0" cy="74.2" r="4"/>
+    <text class="val" x="30.0" y="66.2" text-anchor="start">58</text>
+    <rect class="hit" x="-9.0" y="20" width="26.0" height="64" data-k="Januar" data-v="42 Nachrichten" data-n="Der Lord · Niklas" tabindex="0"/><rect class="hit" x="17.0" y="20" width="26.0" height="64" data-k="Februar" data-v="58 Nachrichten" data-n="Der Lord · Niklas" tabindex="0"/><rect class="hit" x="43.0" y="20" width="26.0" height="64" data-k="März" data-v="41 Nachrichten" data-n="Der Lord · Niklas" tabindex="0"/><rect class="hit" x="69.0" y="20" width="26.0" height="64" data-k="April" data-v="38 Nachrichten" data-n="Der Lord · Niklas" tabindex="0"/><rect class="hit" x="95.0" y="20" width="26.0" height="64" data-k="Mai" data-v="56 Nachrichten" data-n="Der Lord · Niklas" tabindex="0"/><rect class="hit" x="121.0" y="20" width="26.0" height="64" data-k="Juni" data-v="28 Nachrichten" data-n="Der Lord · Niklas" tabindex="0"/><rect class="hit" x="147.0" y="20" width="26.0" height="64" data-k="Juli" data-v="36 Nachrichten" data-n="Der Lord · Niklas" tabindex="0"/><rect class="hit" x="173.0" y="20" width="26.0" height="64" data-k="August" data-v="30 Nachrichten" data-n="Der Lord · Niklas" tabindex="0"/><rect class="hit" x="199.0" y="20" width="26.0" height="64" data-k="September" data-v="20 Nachrichten" data-n="Der Lord · Niklas" tabindex="0"/><rect class="hit" x="225.0" y="20" width="26.0" height="64" data-k="Oktober" data-v="47 Nachrichten" data-n="Der Lord · Niklas" tabindex="0"/><rect class="hit" x="251.0" y="20" width="26.0" height="64" data-k="November" data-v="20 Nachrichten" data-n="Der Lord · Niklas" tabindex="0"/>
+  </svg>
+</figure>
+<figure class="sm">
+  <figcaption><b>Der Neuzugang</b><span>Jo · 90</span></figcaption>
+  <svg viewBox="0 0 268 104" role="img" aria-label="Der Neuzugang (Jo): 90 Nachrichten Januar bis November, Höchstwert 43 im November.">
+    <line class="grid" x1="4" x2="264" y1="84" y2="84"/>
+    <path class="ar-on" d="M4.0 84.0L30.0 84.0L56.0 84.0L82.0 84.0L108.0 84.0L134.0 84.0L160.0 84.0L186.0 83.2L212.0 81.8L238.0 79.1L264.0 76.8L264.0 84L4.0 84Z"/><path class="ln-on" d="M4.0 84.0L30.0 84.0L56.0 84.0L82.0 84.0L108.0 84.0L134.0 84.0L160.0 84.0L186.0 83.2L212.0 81.8L238.0 79.1L264.0 76.8"/>
+    <circle class="dot-on ring" cx="264.0" cy="76.8" r="4"/>
+    <text class="val" x="264.0" y="68.8" text-anchor="end">43</text>
+    <rect class="hit" x="-9.0" y="20" width="26.0" height="64" data-k="Januar" data-v="0 Nachrichten" data-n="Der Neuzugang · Jo" tabindex="0"/><rect class="hit" x="17.0" y="20" width="26.0" height="64" data-k="Februar" data-v="0 Nachrichten" data-n="Der Neuzugang · Jo" tabindex="0"/><rect class="hit" x="43.0" y="20" width="26.0" height="64" data-k="März" data-v="0 Nachrichten" data-n="Der Neuzugang · Jo" tabindex="0"/><rect class="hit" x="69.0" y="20" width="26.0" height="64" data-k="April" data-v="0 Nachrichten" data-n="Der Neuzugang · Jo" tabindex="0"/><rect class="hit" x="95.0" y="20" width="26.0" height="64" data-k="Mai" data-v="0 Nachrichten" data-n="Der Neuzugang · Jo" tabindex="0"/><rect class="hit" x="121.0" y="20" width="26.0" height="64" data-k="Juni" data-v="0 Nachrichten" data-n="Der Neuzugang · Jo" tabindex="0"/><rect class="hit" x="147.0" y="20" width="26.0" height="64" data-k="Juli" data-v="0 Nachrichten" data-n="Der Neuzugang · Jo" tabindex="0"/><rect class="hit" x="173.0" y="20" width="26.0" height="64" data-k="August" data-v="5 Nachrichten" data-n="Der Neuzugang · Jo" tabindex="0"/><rect class="hit" x="199.0" y="20" width="26.0" height="64" data-k="September" data-v="13 Nachrichten" data-n="Der Neuzugang · Jo" tabindex="0"/><rect class="hit" x="225.0" y="20" width="26.0" height="64" data-k="Oktober" data-v="29 Nachrichten" data-n="Der Neuzugang · Jo" tabindex="0"/><rect class="hit" x="251.0" y="20" width="26.0" height="64" data-k="November" data-v="43 Nachrichten" data-n="Der Neuzugang · Jo" tabindex="0"/>
+  </svg>
+</figure>
+      </div>
+      <p class="fnote">Alle acht Felder teilen dieselbe Achse (0–380 Nachrichten je Monat), sind also
+        direkt vergleichbar. Zu sehen sind der Novemberausbruch des Allerheftigsten (365 — der höchste
+        Einzelmonat des Jahres, gegen 115 im Juli), der späte Eintritt des Neuzugangs ab August und
+        die auffällige Gleichmäßigkeit des Kings, der in keinem Monat unter 125 fällt. Die
+        Nachrichtenmenge sagt nichts über Anwesenheit: der Allerheftigste schreibt im November am
+        meisten und trainiert am wenigsten.</p>
+      <details class="numbers"><summary>Zahlen zu dieser Grafik</summary>
+<div class="scroll" tabindex="0"><table><caption>Nachrichten je Mitglied und Monat, Januar bis November</caption><thead><tr><th scope="col">Mitglied</th><th scope="col">Jan</th><th scope="col">Feb</th><th scope="col">Mär</th><th scope="col">Apr</th><th scope="col">Mai</th><th scope="col">Jun</th><th scope="col">Jul</th><th scope="col">Aug</th><th scope="col">Sep</th><th scope="col">Okt</th><th scope="col">Nov</th><th scope="col">Summe</th></tr></thead><tbody><tr><th scope="row">Der King <small>Till</small></th><td>192</td><td>125</td><td>223</td><td>250</td><td>154</td><td>205</td><td>135</td><td>220</td><td>166</td><td>217</td><td>278</td><td><b>2.165</b></td></tr><tr><th scope="row">Der Allerheftigste <small>Debis</small></th><td>158</td><td>191</td><td>175</td><td>152</td><td>215</td><td>234</td><td>115</td><td>176</td><td>152</td><td>178</td><td>365</td><td><b>2.111</b></td></tr><tr><th scope="row">Die Legende <small>Loïc</small></th><td>101</td><td>106</td><td>87</td><td>102</td><td>81</td><td>73</td><td>94</td><td>143</td><td>82</td><td>92</td><td>171</td><td><b>1.132</b></td></tr><tr><th scope="row">Der Allergeilste <small>Max</small></th><td>87</td><td>144</td><td>74</td><td>101</td><td>102</td><td>131</td><td>65</td><td>72</td><td>90</td><td>107</td><td>110</td><td><b>1.083</b></td></tr><tr><th scope="row">Der Kern <small>Sebastian</small></th><td>16</td><td>7</td><td>45</td><td>70</td><td>65</td><td>114</td><td>46</td><td>64</td><td>25</td><td>53</td><td>100</td><td><b>605</b></td></tr><tr><th scope="row">Der Prinz <small>Simon</small></th><td>51</td><td>72</td><td>55</td><td>47</td><td>44</td><td>59</td><td>39</td><td>79</td><td>46</td><td>36</td><td>55</td><td><b>583</b></td></tr><tr><th scope="row">Der Lord <small>Niklas</small></th><td>42</td><td>58</td><td>41</td><td>38</td><td>56</td><td>28</td><td>36</td><td>30</td><td>20</td><td>47</td><td>20</td><td><b>416</b></td></tr><tr><th scope="row">Der Neuzugang <small>Jo</small></th><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>5</td><td>13</td><td>29</td><td>43</td><td><b>90</b></td></tr></tbody></table></div></details>
+    </figure>
+  </section>
+  <!-- ===================== § 6 MUSTER ===================== -->
   <section aria-labelledby="h-muster">
-    <div class="par"><span>§ 5 — Mustererkennung</span><span>Befunde</span></div>
+    <div class="par"><span>§ 6 — Mustererkennung</span><span>Befunde</span></div>
     <h2 id="h-muster">Vier Befunde aus dem Jahr</h2>
     <div class="dossiers">
       <article class="dos">
@@ -473,6 +623,10 @@
       deshalb mit „~“ gekennzeichnet. Die Anwesenheitsrangliste ist eine Einordnung, keine Zählung:
       Wer zum Training kommt, schreibt in der Regel nichts, weshalb Anwesenheit im Chat systematisch
       unterdokumentiert ist. Alle Zitate sind wörtlich, Schreibweisen unverändert.</p>
+    <p>Die vier Grafiken in § 5 beruhen ausschließlich auf Zeitstempel und Absender jeder einzelnen
+      Nachricht und enthalten keine gelesenen Werte. Jede Grafik führt ihre Zahlen in einer
+      aufklappbaren Tabelle mit; im Druck sind diese Tabellen automatisch geöffnet. Die Säulen und
+      Linien tragen dieselben Werte wie die Tabellen — sie ersetzen sie nicht.</p>
     <div class="sign">
       <span>Vorstand · Der King</span>
       <span>Debudy Head · Der Lord</span>
@@ -503,5 +657,59 @@
   })();
 </script>
 
+
+<script>
+  /* Hinweisfeld für die Grafiken. Zeigt dieselben Werte wie die Tabellen darunter —
+     es verdeckt nichts, es erspart nur das Aufklappen. Tastaturfokus verhält sich wie Hover. */
+  (function () {
+    var hits = document.querySelectorAll(".fig .hit");
+    if (!hits.length) return;
+
+    var tip = document.createElement("div");
+    tip.className = "tip";
+    tip.setAttribute("role", "status");
+    var vEl = document.createElement("b"), kEl = document.createElement("span"),
+        nEl = document.createElement("span");
+    tip.append(kEl, vEl, nEl);
+    document.body.appendChild(tip);
+
+    function show(el, cx, cy) {
+      /* textContent, nie innerHTML: die Beschriftungen stammen aus den Daten. */
+      kEl.textContent = el.dataset.k || "";
+      vEl.textContent = el.dataset.v || "";
+      nEl.textContent = el.dataset.n || "";
+      nEl.hidden = !el.dataset.n;
+      tip.classList.add("on");
+      var r = tip.getBoundingClientRect(), pad = 12;
+      var x = Math.min(Math.max(pad, cx + 14), window.innerWidth - r.width - pad);
+      var y = Math.min(Math.max(pad, cy - r.height - 14), window.innerHeight - r.height - pad);
+      tip.style.left = x + "px";
+      tip.style.top = y + "px";
+    }
+    function hide() { tip.classList.remove("on"); }
+
+    hits.forEach(function (el) {
+      el.addEventListener("pointermove", function (e) { show(el, e.clientX, e.clientY); });
+      el.addEventListener("pointerleave", hide);
+      el.addEventListener("focus", function () {
+        var b = el.getBoundingClientRect();
+        show(el, b.left + b.width / 2, b.top + b.height / 2);
+      });
+      el.addEventListener("blur", hide);
+    });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") hide(); });
+
+    /* Im Druck sollen die Zahlen mit auf das Papier. */
+    var nums = document.querySelectorAll("details.numbers");
+    function openAll(v) { nums.forEach(function (d) { if (v) { d.dataset.was = d.open ? "1" : ""; d.open = true; } else { d.open = d.dataset.was === "1"; } }); }
+    if (window.matchMedia) {
+      var mq = window.matchMedia("print");
+      mq.addEventListener ? mq.addEventListener("change", function (e) { openAll(e.matches); })
+                          : window.addEventListener("beforeprint", function () { openAll(true); });
+    }
+    window.addEventListener("beforeprint", function () { openAll(true); });
+    window.addEventListener("afterprint", function () { openAll(false); });
+  })();
+</script>
 </body>
 </html>

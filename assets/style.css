@@ -267,3 +267,93 @@ tbody tr.lead td.who { color: var(--stamp); }
   .scroll { overflow: visible; }
   table { min-width: 0; }
 }
+
+/* ---------- Grafiken ---------- */
+/* Zwei Markenfarben: Tinte (zurückgenommen) und Stempelrot (hervorgehoben).
+   Keine kategoriale Palette — Hervorhebung durch Farbigkeit, nicht durch Aufhellung.
+   Gemessen mit validate_palette.js: volle Tinte gegen Stempelrot ergibt ΔE 16,7 (hell)
+   bzw. 24,4 (dunkel) und Kontrast 10,9:1 / 12,3:1. Eine abgeblendete Tinte wurde
+   verworfen: bei 30–75 % Deckkraft fällt der CVD-Abstand auf bis zu 1,9 — Rot und Grau
+   sind für Rotblinde dann nicht mehr zu unterscheiden. Deshalb keine opacity auf Marken. */
+.fig { margin: 0 0 2.6rem; }
+.fig > figcaption {
+  font-family: var(--mono); font-size: .68rem; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--ink); border-bottom: 1px solid var(--ink); padding-bottom: .4rem; margin-bottom: 1rem;
+}
+.fig .fno { color: var(--stamp); margin-right: .8rem; }
+.plot { overflow-x: auto; }
+.plot svg { display: block; width: 100%; height: auto; }   /* Obergrenze je Grafik inline: 1:1, damit 24px-Marken 24px bleiben */
+.fnote {
+  font-family: var(--mono); font-size: .76rem; line-height: 1.6rem; color: var(--ink-soft);
+  max-width: 64ch; margin: 1rem 0 0; border-top: 1px dotted var(--rule); padding-top: .6rem;
+}
+
+/* Marken */
+.mk-on  { fill: var(--stamp); }
+.mk-off { fill: var(--ink); }
+.ln-on  { fill: none; stroke: var(--stamp); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.ln-off { fill: none; stroke: var(--ink); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.ar-on  { fill: var(--stamp); opacity: .1; }
+.dot-on { fill: var(--stamp); }
+.ring   { stroke: var(--paper); stroke-width: 2; }
+
+/* Gerüst — Haarlinien, durchgezogen, zurückgenommen */
+.grid { stroke: var(--rule); stroke-width: 1; }
+.ax   { font-family: var(--mono); font-size: 11px; fill: var(--ink-soft); font-variant-numeric: tabular-nums; }
+.val  { font-family: var(--mono); font-size: 12px; fill: var(--ink); font-variant-numeric: tabular-nums; }
+.key-on  { font-family: var(--mono); font-size: 11px; fill: var(--ink); }
+.key-off { font-family: var(--mono); font-size: 11px; fill: var(--ink-soft); }
+.key-on::before { content: ""; }
+.frist   { stroke: var(--pen); stroke-width: 1; }
+.frist-t { font-family: var(--mono); font-size: 10px; letter-spacing: .1em; fill: var(--pen); text-transform: uppercase; }
+
+/* Trefferflächen */
+.hit { fill: transparent; cursor: crosshair; }
+.hit:hover, .hit:focus-visible { fill: var(--ink); fill-opacity: .06; outline: none; }
+
+/* Legendenschlüssel als Linienstück vor dem Reihennamen */
+.plot svg .key-on, .plot svg .key-off { dominant-baseline: middle; }
+
+/* Small Multiples */
+.smalls { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 0; border-top: 1px solid var(--rule); }
+.sm { margin: 0; padding: .7rem .9rem 1rem; border-bottom: 1px solid var(--rule); border-right: 1px solid var(--rule); }
+.sm:nth-child(2n) { border-right: 0; }
+@media (max-width: 41rem) { .sm { border-right: 0; } }
+.sm figcaption { font-family: var(--mono); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; line-height: 1.3rem; }
+.sm figcaption b { font-weight: 400; color: var(--ink); display: block; }
+.sm figcaption span { color: var(--ink-soft); }
+.sm svg { display: block; width: 100%; max-width: 268px; height: auto; margin-top: .3rem; }
+
+/* Zahlen zur Grafik */
+.numbers { margin-top: 1rem; border-top: 1px dotted var(--rule); }
+.numbers summary {
+  font-family: var(--mono); font-size: .66rem; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--ink-soft); cursor: pointer; padding: .5rem 0;
+}
+.numbers summary:hover { color: var(--stamp); }
+.numbers table { min-width: 32rem; }
+.numbers tbody th {
+  text-align: left; padding-left: 0; font-family: var(--cond); font-weight: 400;
+  font-size: 1.05rem; text-transform: uppercase; letter-spacing: .04em;
+}
+.numbers tbody th small { display: block; font-family: var(--mono); font-size: .62rem; letter-spacing: .1em; text-transform: none; color: var(--ink-soft); }
+.numbers tbody td { font-size: .82rem; }
+
+/* Hinweisfeld */
+.tip {
+  position: fixed; z-index: 20; pointer-events: none; opacity: 0; transition: opacity .1s;
+  background: var(--paper); border: 1px solid var(--ink); padding: .4rem .55rem;
+  font-family: var(--mono); font-size: .72rem; line-height: 1.25rem; max-width: 18rem;
+  box-shadow: 2px 2px 0 var(--rule);
+}
+.tip.on { opacity: 1; }
+.tip b { display: block; font-size: .86rem; font-weight: 400; font-variant-numeric: tabular-nums; }
+.tip span { display: block; color: var(--ink-soft); font-size: .66rem; letter-spacing: .1em; text-transform: uppercase; }
+
+@media print {
+  .numbers { border-top: 0; }
+  .numbers summary { display: none; }
+  .numbers > div { overflow: visible; }
+  .plot { overflow: visible; }
+  .tip { display: none; }
+}
