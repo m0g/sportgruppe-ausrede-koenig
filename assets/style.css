@@ -1,0 +1,269 @@
+/* ===========================================================
+   Sportgruppe "Sport Mo, Di und Saufen" — Jahresbericht 2026
+   Gestaltung: Amtsformular / Vereinsakte
+   =========================================================== */
+
+:root {
+  /* Papier & Tinte */
+  --paper:      #DEE1D8;   /* blasses Behördengrün-grau */
+  --paper-2:    #D3D7CB;
+  --ink:        #1B2420;   /* Schwarz mit Grünstich */
+  --ink-soft:   #4A5550;
+  --rule:       #B2B9AB;
+  --stamp:      #A8323A;   /* Prüfstempelrot */
+  --pen:        #2B4470;   /* Kugelschreiberblau */
+  --raster:     rgba(27, 36, 32, .055);
+
+  /* Schrift */
+  --serif: Georgia, "Iowan Old Style", "Times New Roman", serif;
+  --cond:  "Arial Narrow", "Helvetica Neue Condensed", "Liberation Sans Narrow", Haettenschweiler, Impact, sans-serif;
+  --mono:  ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", "Courier New", monospace;
+
+  --w: 74rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper:    #151916;
+    --paper-2:  #1D231F;
+    --ink:      #DDE3DA;
+    --ink-soft: #94A09A;
+    --rule:     #3A443D;
+    --stamp:    #DB6A70;
+    --pen:      #8BA8DA;
+    --raster:   rgba(221, 227, 218, .05);
+  }
+}
+
+/* Umschalter gewinnt in beide Richtungen gegen die Media Query */
+:root[data-theme="dark"] {
+  --paper:#151916; --paper-2:#1D231F; --ink:#DDE3DA; --ink-soft:#94A09A;
+  --rule:#3A443D; --stamp:#DB6A70; --pen:#8BA8DA; --raster:rgba(221,227,218,.05);
+}
+:root[data-theme="light"] {
+  --paper:#DEE1D8; --paper-2:#D3D7CB; --ink:#1B2420; --ink-soft:#4A5550;
+  --rule:#B2B9AB; --stamp:#A8323A; --pen:#2B4470; --raster:rgba(27,36,32,.055);
+}
+
+/* ---------- Reset ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  background-image: repeating-linear-gradient(var(--raster) 0 1px, transparent 1px 2.1rem);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.0625rem;
+  line-height: 2.1rem;
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible { outline: 2px solid var(--stamp); outline-offset: 2px; }
+
+.sheet {
+  max-width: var(--w);
+  margin: 0 auto;
+  padding: 2.2rem 1.5rem 7rem;
+}
+
+/* ---------- Themenumschalter ---------- */
+.theme-toggle {
+  position: fixed; top: .9rem; right: .9rem; z-index: 10;
+  font-family: var(--mono); font-size: .62rem; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--ink-soft); background: var(--paper); border: 1px solid var(--rule);
+  padding: .4rem .6rem; cursor: pointer; line-height: 1;
+}
+.theme-toggle:hover { color: var(--stamp); border-color: var(--stamp); }
+@media print { .theme-toggle { display: none; } }
+
+/* ---------- Formularkopf ---------- */
+.masthead { border-top: 3px solid var(--ink); border-bottom: 1px solid var(--ink); padding: 1.1rem 0 .7rem; }
+.org {
+  font-family: var(--mono); font-size: .7rem; letter-spacing: .18em; text-transform: uppercase;
+  color: var(--ink-soft); display: flex; flex-wrap: wrap; gap: .4rem 1.4rem;
+}
+h1 {
+  font-family: var(--cond);
+  font-size: clamp(2.9rem, 11vw, 7.5rem);
+  line-height: .9; margin: .5rem 0 .3rem;
+  letter-spacing: -.005em; text-transform: uppercase; font-weight: 700;
+  text-wrap: balance;
+}
+.subtitle {
+  font-family: var(--cond); font-size: clamp(1rem, 2.6vw, 1.45rem); text-transform: uppercase;
+  letter-spacing: .12em; color: var(--stamp); margin: 0 0 .5rem;
+}
+
+.meta {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(10.5rem, 1fr));
+  gap: 0; border-bottom: 1px solid var(--ink); margin: 0;
+}
+.meta > div { border-right: 1px solid var(--rule); padding: .55rem .7rem .6rem; }
+.meta > div:last-child { border-right: 0; }
+.meta dt { font-family: var(--mono); font-size: .64rem; letter-spacing: .15em; text-transform: uppercase; color: var(--ink-soft); }
+.meta dd { font-family: var(--mono); font-size: .9rem; margin: .15rem 0 0; font-variant-numeric: tabular-nums; }
+
+/* ---------- Abschnitte ---------- */
+section { margin-top: 3.4rem; }
+.par {
+  font-family: var(--mono); font-size: .72rem; letter-spacing: .2em; text-transform: uppercase;
+  color: var(--ink-soft); border-bottom: 1px solid var(--rule); padding-bottom: .4rem; margin-bottom: 1.4rem;
+  display: flex; justify-content: space-between; gap: 1rem; align-items: baseline;
+}
+h2 {
+  font-family: var(--cond); text-transform: uppercase; letter-spacing: .02em;
+  font-size: clamp(1.6rem, 4.4vw, 2.5rem); line-height: 1.05; margin: 0 0 .9rem; text-wrap: balance;
+}
+h3 {
+  font-family: var(--cond); text-transform: uppercase; letter-spacing: .06em;
+  font-size: 1.22rem; margin: 0 0 .2rem;
+}
+p { margin: 0 0 1.1rem; max-width: 64ch; }
+.lede { font-size: 1.18rem; line-height: 2.2rem; }
+.tight { margin: .4rem 0 0; }
+
+/* ---------- Urteil & Stempel ---------- */
+.verdict {
+  position: relative; margin-top: 2.6rem;
+  border: 1px solid var(--ink); background: var(--paper-2);
+  padding: 2rem 1.6rem 1.7rem; overflow: hidden;
+}
+.verdict .award {
+  font-family: var(--mono); font-size: .7rem; letter-spacing: .22em; text-transform: uppercase; color: var(--stamp);
+}
+.verdict .name {
+  font-family: var(--cond); text-transform: uppercase; font-size: clamp(2.3rem, 9.5vw, 5.6rem);
+  line-height: .88; margin: .35rem 0 .2rem; letter-spacing: -.005em;
+  max-width: 20ch; text-wrap: balance;
+}
+.verdict .alias { font-family: var(--mono); font-size: .8rem; letter-spacing: .1em; color: var(--ink-soft); margin: 0; }
+.verdict .cite { margin-top: 1.3rem; max-width: 52ch; border-left: 3px solid var(--stamp); padding-left: 1rem; }
+.verdict .cite p { margin: 0 0 .5rem; }
+.verdict .cite p:last-child { margin-bottom: 0; }
+.verdict .cite .ruling-line {
+  font-family: var(--mono); font-size: .78rem; line-height: 1.5rem; color: var(--ink-soft);
+}
+
+.stamp {
+  position: absolute; right: 1.1rem; top: 1.4rem; transform: rotate(9deg);
+  border: 2.5px solid var(--stamp); color: var(--stamp);
+  padding: .45rem .7rem .4rem; text-align: center; opacity: .88;
+  font-family: var(--mono); line-height: 1.15;
+}
+.stamp b { display: block; font-size: 1.05rem; letter-spacing: .16em; }
+.stamp span { display: block; font-size: .56rem; letter-spacing: .18em; }
+@media (max-width: 42rem) {
+  .stamp { position: static; transform: rotate(-2deg); display: inline-block; margin-bottom: .8rem; }
+}
+
+/* ---------- Tabelle ---------- */
+.scroll { overflow-x: auto; border-bottom: 1px solid var(--ink); }
+table { width: 100%; border-collapse: collapse; min-width: 44rem; }
+caption {
+  text-align: left; font-family: var(--mono); font-size: .68rem; letter-spacing: .12em;
+  text-transform: uppercase; color: var(--ink-soft); padding-bottom: .5rem;
+}
+th, td { text-align: right; padding: .55rem .75rem; border-bottom: 1px solid var(--rule); }
+th:first-child, td:first-child { text-align: left; padding-left: 0; }
+th:last-child, td:last-child { padding-right: 0; }
+thead th {
+  font-family: var(--mono); font-weight: 400; font-size: .64rem; letter-spacing: .13em;
+  text-transform: uppercase; color: var(--ink-soft); border-bottom: 1px solid var(--ink);
+  vertical-align: bottom; line-height: 1.3rem;
+}
+tbody td { font-family: var(--mono); font-size: .9rem; font-variant-numeric: tabular-nums; line-height: 1.5rem; }
+tbody td.who {
+  font-family: var(--cond); font-size: 1.22rem; text-transform: uppercase; letter-spacing: .04em;
+}
+tbody td.who small {
+  display: block; font-family: var(--mono); font-size: .62rem; letter-spacing: .1em;
+  text-transform: none; color: var(--ink-soft);
+}
+tbody tr.lead td { background: var(--paper-2); }
+tbody tr.lead td.who { color: var(--stamp); }
+.bar { display: flex; align-items: center; gap: .45rem; justify-content: flex-end; }
+.bar i { display: block; height: .5rem; background: var(--stamp); opacity: .8; }
+.bar u { text-decoration: none; }
+
+/* ---------- Rangliste der Ausreden ---------- */
+.ranks { display: grid; gap: 0; border-top: 1px solid var(--ink); }
+.rank {
+  display: grid; grid-template-columns: 3.4rem 1fr; gap: 0 1.2rem;
+  border-bottom: 1px solid var(--rule); padding: 1.3rem 0 1.25rem;
+}
+.rank > .no {
+  font-family: var(--cond); font-size: 2.5rem; line-height: 1; color: var(--stamp);
+  font-variant-numeric: tabular-nums;
+}
+.rank .slip {
+  font-family: var(--mono); font-size: .66rem; letter-spacing: .13em; text-transform: uppercase;
+  color: var(--ink-soft); margin-bottom: .45rem;
+}
+.rank blockquote { margin: 0 0 .6rem; font-size: 1.1rem; line-height: 1.95rem; max-width: 60ch; }
+.rank blockquote::before { content: "\201E"; }
+.rank blockquote::after  { content: "\201C"; }
+.rank .ruling {
+  font-family: var(--mono); font-size: .78rem; line-height: 1.5rem; color: var(--ink-soft);
+  max-width: 62ch; border-top: 1px dotted var(--rule); padding-top: .45rem; margin: 0;
+}
+.rank .ruling b {
+  color: var(--stamp); font-weight: 400; letter-spacing: .08em; text-transform: uppercase; font-size: .68rem;
+}
+@media (max-width: 34rem) {
+  .rank { grid-template-columns: 1fr; }
+  .rank > .no { font-size: 1.8rem; }
+}
+
+/* ---------- Personalakten ---------- */
+.dossiers {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr));
+  gap: 0; border-top: 1px solid var(--ink);
+}
+.dos { border-bottom: 1px solid var(--rule); border-right: 1px solid var(--rule); padding: 1.2rem 1.1rem 1.3rem; }
+.dos:nth-child(2n) { border-right: 0; }
+@media (max-width: 41rem) { .dos { border-right: 0; } }
+.dos .role { font-family: var(--mono); font-size: .64rem; letter-spacing: .14em; text-transform: uppercase; color: var(--stamp); }
+.dos p { margin: .4rem 0 0; }
+.dos .tally {
+  font-family: var(--mono); font-size: .7rem; letter-spacing: .1em; text-transform: uppercase;
+  color: var(--ink-soft); margin-top: .8rem; border-top: 1px dotted var(--rule); padding-top: .5rem;
+  line-height: 1.45rem;
+}
+
+/* ---------- Verfahrensordnung ---------- */
+.rules { border-top: 1px solid var(--ink); margin: 0; }
+.rule-row {
+  display: grid; grid-template-columns: 7.5rem 1fr; gap: 0 1.2rem;
+  border-bottom: 1px solid var(--rule); padding: .95rem 0;
+}
+.rule-row dt {
+  font-family: var(--mono); font-size: .7rem; letter-spacing: .1em; color: var(--ink-soft);
+  font-variant-numeric: tabular-nums;
+}
+.rule-row dd { margin: 0; max-width: 62ch; }
+.rule-row dd em { color: var(--pen); font-style: italic; }
+@media (max-width: 34rem) {
+  .rule-row { grid-template-columns: 1fr; gap: .2rem; }
+}
+
+/* ---------- Fußnoten ---------- */
+.notes {
+  margin-top: 3.6rem; border-top: 3px solid var(--ink); padding-top: 1.1rem;
+  font-family: var(--mono); font-size: .76rem; line-height: 1.6rem; color: var(--ink-soft);
+}
+.notes p { max-width: 70ch; margin-bottom: .8rem; }
+.sign {
+  display: flex; flex-wrap: wrap; gap: .3rem 2.5rem; margin-top: 1.4rem;
+  font-family: var(--mono); font-size: .66rem; letter-spacing: .14em; text-transform: uppercase;
+}
+.sign span { border-top: 1px solid var(--ink); padding-top: .35rem; min-width: 11rem; color: var(--ink); }
+
+/* ---------- Druck ---------- */
+@media print {
+  body { background: #fff; background-image: none; color: #000; }
+  .verdict { background: none; }
+  .scroll { overflow: visible; }
+  table { min-width: 0; }
+}
