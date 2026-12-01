@@ -293,7 +293,7 @@ tbody tr.lead td.who { color: var(--stamp); }
 .mk-off { fill: var(--ink); }
 .ln-on  { fill: none; stroke: var(--stamp); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
 .ln-off { fill: none; stroke: var(--ink); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
-.ar-on  { fill: var(--stamp); opacity: .1; }
+.ar-on  { fill: var(--stamp); fill-opacity: .1; }   /* fill-opacity, nicht opacity: multipliziert sich sonst mit dem Attribut */
 .dot-on { fill: var(--stamp); }
 .ring   { stroke: var(--paper); stroke-width: 2; }
 
